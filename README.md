@@ -44,7 +44,7 @@ structurées, sitemap et robots.txt. Il n'y a **aucun `your-domain.com` à rempl
 | À faire | Où |
 |---|---|
 | Ajuster prix, durées, connexions | objet `PLANS` dans le `<script>` **et** les cartes `<article class="plan">` |
-| Changer le numéro | chercher `16728962871` (liens), `+1 672 896 2871` (texte visible) et reconstruire `assets/og-image.webp`, le numéro y est dessiné |
+| Changer le numéro | chercher `447412836986` (liens), `+44 7412 836986` (texte visible) et reconstruire `assets/og-image.webp`, le numéro y est dessiné |
 | Pages légales | mentions légales, politique de confidentialité et CGV sont généralement attendues en France pour une vente en ligne — dites-moi si vous voulez que je les rédige |
 
 ## 3. Téléversement
@@ -294,7 +294,7 @@ elles, la page retombe sur la pile système et reste correcte.
 
 - Aucun défilement horizontal à 320 / 360 / 390 / 430 / 540 / 600 / 720 / 768 / 820 / 1024 / 1180 /
   1300 / 1440 / 1600 / 1920 px, sur les cinq pages
-- Zéro lien `tel:` et zéro `mailto:`, tous les liens WhatsApp vers `wa.me/16728962871`
+- Zéro lien `tel:` et zéro `mailto:`, tous les liens WhatsApp vers `wa.me/447412836986`
 - Aucun champ de carte bancaire nulle part (vérifié : 0 champ `cc-*`)
 - Aucun message WhatsApp issu des cartes d'offre ne contient « IPTV »
 - Compteur de connexions : Gold ×3 → 134,97 €, repris à l'identique dans le checkout

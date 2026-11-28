@@ -3,8 +3,8 @@
 import pathlib, urllib.parse, re
 
 D = pathlib.Path(__file__).parent.parent
-PHONE = '16728962871'
-PHONE_V = '+1 672 896 2871'
+PHONE = '447412836986'
+PHONE_V = '+44 7412 836986'
 DOMAIN = 'https://france-iptv.website'
 
 def slug_url(slug):
@@ -168,7 +168,7 @@ def shell(title, desc, slug, inner, extra_head=''):
     </nav>
     <div class="hdr__right">
       <a class="hdr__wa" href="{{WA_GENERIC}}" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
-        <svg><use href="#i-wa"></use></svg><span>WhatsApp &bull; +1 672 896 2871</span></a>
+        <svg><use href="#i-wa"></use></svg><span>WhatsApp &bull; +44 7412 836986</span></a>
       <a class="btn btn-gold" href="/#tarifs">Commencer</a>
       <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
     </div>
@@ -197,7 +197,7 @@ def shell(title, desc, slug, inner, extra_head=''):
         </a>
         <p>Un service d'abonnement IPTV pensé pour la France : installation simple, large compatibilité et une
           assistance assurée par de vraies personnes.</p>
-        <a class="ftr__wa" href="{{WA_GENERIC}}" target="_blank" rel="noopener"><svg><use href="#i-wa"></use></svg> +1 672 896 2871</a>
+        <a class="ftr__wa" href="{{WA_GENERIC}}" target="_blank" rel="noopener"><svg><use href="#i-wa"></use></svg> +44 7412 836986</a>
       </div>
       <div><h4>Navigation</h4><ul>
         <li><a href="/">Accueil</a></li>
@@ -241,7 +241,7 @@ def shell(title, desc, slug, inner, extra_head=''):
     </div>
     <div class="wa__foot">
       <a class="btn btn-wa btn-lg btn-block" href="{{WA_GENERIC}}" target="_blank" rel="noopener"><svg><use href="#i-wa"></use></svg> Démarrer la discussion</a>
-      <p>Vous serez redirigé vers WhatsApp.<br>+1 672 896 2871</p>
+      <p>Vous serez redirigé vers WhatsApp.<br>+44 7412 836986</p>
     </div>
   </div>
   <button class="wa__bubble" id="waBubble" aria-label="Ouvrir la discussion WhatsApp" aria-expanded="false" aria-controls="waPanel">
@@ -529,7 +529,7 @@ for a in ARTICLES:
       <p>Dites-nous quel appareil vous utilisez et combien de personnes regardent en même temps chez vous. Nous vous
         dirons quelle offre a du sens — et laquelle n'en a pas.</p>
       <a class="btn btn-wa btn-lg btn-block" href="{{WA_GENERIC}}" target="_blank" rel="noopener"><svg><use href="#i-wa"></use></svg> Écrire sur WhatsApp</a>
-      <small>+1 672 896 2871 &bull; réponse en général en quelques minutes</small>
+      <small>+44 7412 836986 &bull; réponse en général en quelques minutes</small>
     </div>
   </div>
 </section>
