@@ -72,7 +72,7 @@
      COMMANDE — WhatsApp uniquement. Pas de formulaire, pas de
      page de paiement, aucune donnée personnelle collectée ici.
      ============================================================ */
-  var WA_PHONE = '447412836986';
+  var WA_PHONE = '447412$1820$2613';
 
   var PLANS = {
     bronze:    {name:'Bronze',    months:12, bonus:0, price:39.99},
